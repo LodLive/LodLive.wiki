@@ -4,4 +4,4 @@ Welcome to the LodLive wiki!
 * See Markdown Files under /docs/
 
 ##Feature Requests
-* See [here](Feature_Requests)
+* See [here](https://github.com/dvcama/LodLive/wiki/Feature_Requests)
