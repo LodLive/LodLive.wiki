@@ -1,11 +1,10 @@
-Welcome to the LodLive wiki!
+These materials have been collected to show how LodLive is used all around the world, they are videos, slides for lectures and other stuff.
 
-## Documentation
-* See [Markdown][md_syntax] Files under [/docs/][docs]
+## [[Videos]]
 
-##Feature Requests
-* See [here][wiki_FRQ]
+## [[Slides / Papers]]
 
-[docs]: https://github.com/dvcama/LodLive/tree/documentation/docs
-[md_syntax]: http://daringfireball.net/projects/markdown/syntax
-[wiki_FRQ]: https://github.com/dvcama/LodLive/wiki/Feature_Requests
+## [[Reuses of LodLive]]
+
+
+
